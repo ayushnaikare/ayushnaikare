@@ -1,4 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ayush 👋
+
+🎓 CSBS Student at MIT-WPU  
+💻 Interested in Software Development, AI/ML & Analytics  
+🚀 Currently building projects using Python and Web Technologies  
+🏆 National-Level Dodgeball Player  
+
+## Skills
+- Python
+- HTML/CSS
+- JavaScript
+- SQL
+- GitHub
+
+## Current Project
+📌 Expense Tracker Web App## Hi there 👋
 
 <!--
 **ayushnaikare/ayushnaikare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
